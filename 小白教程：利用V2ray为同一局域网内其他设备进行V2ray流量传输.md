@@ -1,12 +1,12 @@
 【目录】
 
 > 一、对已共享v2ray的Android移动设备进行连接
-> 1、连接至另一台Android移动设备
-> 2、连接至Windows电脑
+1、连接至另一台Android移动设备
+2、连接至Windows电脑
 
 > 二、对已共享v2ray的Windows电脑进行连接
-> 1、连接至Android移动设备
-> 2、连接至另一台Windows电脑
+1、连接至Android移动设备
+2、连接至另一台Windows电脑
 
 【正文】
 
@@ -45,7 +45,6 @@
 1）进入手机设置--->“WLAN”--->长按已连接的WIFI，点“修改网络”，“高级选项”打勾（MIUI点右边的按钮直接进入）--->代理设置为“手动”--->主机名填设备A的IP地址，端口填设备A的v2ray共享端口，其它不用改
 2）点击“确定”保存修改
 3）测试连接。设备B访问www.google.com，被告知网页无法打开，访问www.baidu.com（国内网站）同样无法打开，看到v2rayN信息栏里提示 "设备IP":"设备端口" rejected  Proxy|Socks: unknown Socks version: 71,67,80 etc.
-------------------------------------------------------------
 4）问题原因：由于Android设备所设置的代理协议为http（即http代理），而v2rayN所设置的inboud为socks协议，且无法用v2rayN直接进行修改（原因不详）
 5）解决方法：回到设备A，在电脑托盘栏找到v2rayN图标，鼠标右键退出v2rayN--->快捷键“Win(徽标键)+R”，输入notepad打开记事本--->找到与v2rayN.exe同一目录下的文件config.json，拖动到记事本打开它--->找到“inbound”之后大括弧{}所括住的“protocol”，将右边的字符“socks”修改为“http”--->快捷键“Ctrl+S”保存修改，关闭记事本
 5）直接打开v2ray.exe，启动v2ray内核
