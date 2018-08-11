@@ -1,13 +1,12 @@
 【目录】
 
 > 一、对已共享v2ray的Android移动设备进行连接
-
-1、连接至另一台Android移动设备
-2、连接至Windows电脑
+> * 1、连接至另一台Android移动设备;
+> * 2、连接至Windows电脑
 
 > 二、对已共享v2ray的Windows电脑进行连接
-1、连接至Android移动设备
-2、连接至另一台Windows电脑
+> * 1、连接至Android移动设备;
+> * 2、连接至另一台Windows电脑
 
 【正文】
 
